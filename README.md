@@ -199,9 +199,12 @@ flowchart LR
 
 ```bash
 cargo fmt --all -- --check
-cargo clippy --all-targets -- -D warnings
-cargo test
+cargo gc clippy --all-targets -- -D warnings
+cargo gc test
 ```
+
+`cargo gc` 는 [cargo-gc](https://github.com/leostera/cargo-gc) 로 Cargo 명령을 그대로 실행한 뒤 쓸 수 없게 된 빌드 산출물을 지웁니다.
+`brew tap leostera/cargo-gc https://github.com/leostera/cargo-gc && brew install leostera/cargo-gc/cargo-gc` 또는 `cargo install cargo-gc --locked` 로 설치합니다.
 
 규칙은 [AGENTS.md](AGENTS.md) 를 봅니다.
 

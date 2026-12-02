@@ -27,9 +27,11 @@ Before opening a pull request, all of these must pass:
 
 ```bash
 cargo fmt --all -- --check
-cargo clippy --all-targets -- -D warnings
-cargo test
+cargo gc clippy --all-targets -- -D warnings
+cargo gc test
 ```
+
+Run Cargo through cargo gc: `cargo gc build`, `cargo gc test`, `cargo gc clippy`, and so on.
 
 ## Layering
 
